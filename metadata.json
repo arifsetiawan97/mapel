@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal Pintar SMP",
+  "description": "Aplikasi Generator & Manajemen Jadwal Pelajaran Otomatis SMP dengan Algoritma Anti-Bentrok, Pemerataan Beban JP Guru, Matriks Interaktif, Sinkronisasi Kalender, dan Dokumen Pengesahan Resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
